@@ -214,6 +214,13 @@ class Game {
       else if (performance.now() - start.t < 350) this.jump();
       start = null;
     });
+    const suspendMobileRun = () => {
+      start = null;
+      if (this.mode === "run" && !this.cutscene && !this.qa?.autopilot) void this.pause();
+    };
+    window.addEventListener("blur", suspendMobileRun);
+    window.addEventListener("pagehide", suspendMobileRun);
+    window.addEventListener("mobile-game-interruption", suspendMobileRun);
     document.addEventListener("visibilitychange", () => {
       audio.setHidden(document.hidden);
       if (document.hidden && this.mode === "run" && !this.cutscene && !this.qa?.autopilot) void this.pause();

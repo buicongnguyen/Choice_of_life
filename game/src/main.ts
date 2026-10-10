@@ -1,3 +1,4 @@
+import './mobile-game-init.mjs';
 import "./ui/style.css";
 
 const params = new URLSearchParams(location.search);
