@@ -1,4 +1,4 @@
-"""Choice of Life toy-diorama art kit for Blender 4.5 (run headless).
+"""Choice of Life toy-diorama art kit for Blender 5.2.5 LTS (run headless).
 
 Every asset is built from soft-bevelled primitives with glossy, saturated
 materials. A height-based vertex colour ("painted light") cools and darkens the

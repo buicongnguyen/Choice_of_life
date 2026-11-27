@@ -1,4 +1,4 @@
-"""Renders the Choice of Life UI art (logo and icons) in Blender 4.5, headless.
+"""Renders the Choice of Life UI art (logo and icons) in Blender 5.2.5 LTS, headless.
 
     blender --background --factory-startup --python art/ui/build_ui.py -- [name ...]
 

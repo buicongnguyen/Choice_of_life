@@ -36,7 +36,7 @@ node game/tests/ui-audit.mjs out/ # every screen at phone, landscape-phone, tabl
 - `game/src/game` — pure logic: life state, story data, course generator (always leaves a free lane), fixed-step runner, ending. No DOM or Three.js.
 - `game/src/render` — Three.js: engine, sky moods, sea shader, world streaming, people and procedural animation (feet planted to match the ground: `gait.ts`), pickups, particles, camera director. Small living things are drawn as instances: ground scatter (`scatter.ts`), gulls (`flock.ts`, `gulls.ts`), footprints and ripples (`marks.ts`); scenery and characters are colour-baked to save draw calls (`bake.ts`), and `governor.ts` lowers resolution, then bloom, on slow devices.
 - `game/src/ui`, `game/src/audio` — DOM overlay and procedural WebAudio score and effects.
-- `art/` — Blender 4.5 generators for every model (`node art/run-blender.mjs [group|name]` rebuilds and packs into `public/models`) and the UI logo and icons (`art/ui/build_ui.py` → `public/ui`). The tiny scatter props live in `art/sets/tiny.py`, each with a triangle budget.
+- `art/` — Blender 5.2.5 LTS generators for every model (`node art/run-blender.mjs [group|name]` rebuilds and packs into `public/models`) and the UI logo and icons (`art/ui/build_ui.py` → `public/ui`). The tiny scatter props live in `art/sets/tiny.py`, each with a triangle budget.
 
 QA: `?qa=1&auto=1&speed=8&policy=warm` plays a life by itself; `?view=cast` and `?view=models&names=a,b` are art review views.
 
